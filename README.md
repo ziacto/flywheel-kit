@@ -1,3 +1,5 @@
+![Flywheel Kit — repo-native memory for Claude Code](assets/banner.png)
+
 # Flywheel Kit
 
 **Claude forgets everything between sessions. Your project shouldn't.**
