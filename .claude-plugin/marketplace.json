@@ -1,0 +1,14 @@
+{
+  "name": "flywheel-kit",
+  "owner": {
+    "name": "Zia Shahid",
+    "url": "https://github.com/ziacto"
+  },
+  "plugins": [
+    {
+      "name": "flywheel",
+      "source": "./",
+      "description": "Give every project a memory that compounds: /flywheel-init scaffolds the knowledge base, /flywheel-export and /flywheel-import share sanitized learnings between projects and people."
+    }
+  ]
+}
