@@ -1,7 +1,7 @@
 ---
 title: <the lesson in one line, as advice>
 date: <YYYY-MM-DD>
-origin: <who/which project first learned it — e.g. "zia/zplay">
+origin: <who/which project first learned it — e.g. "yourname/yourapp">
 applies_to: <any | mobile | web | backend | flutter | android | ...>
 category: <comma-separated tags>
 ---

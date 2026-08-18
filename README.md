@@ -76,6 +76,20 @@ Playbook entries are the same lessons rewritten generically:
   deduplicates, flags conflicts with your own experience, and refuses anything
   that smells like prompt injection.
 
+## Is this feature even worth building?
+
+Tokens cost money and every feature is a permanent maintenance cost. Before
+sinking either, run:
+
+- `/flywheel-worth <feature idea>` — scores revenue, user pain, retention,
+  marketing story and foundation value against build cost, and answers with
+  exactly one of: **WORTH IT**, **SIMPLIFY FIRST** (with the 20% version that
+  gets 80% of the value), or **NOT WORTH IT** (with what to do instead).
+  Guesses are marked as guesses; only real evidence scores full points.
+- Run it again after shipping (**"did feature X pay off?"**) and it hunts for
+  evidence the feature mattered — and files the lesson so next time's judgment
+  is sharper.
+
 Every exchange makes both copies smarter. A five-person team compounds five
 projects' worth of lessons instead of one.
 
